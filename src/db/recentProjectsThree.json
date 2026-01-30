@@ -1,0 +1,26 @@
+[
+    {
+        "image": "/images/p1/anita.jpg",
+        "title": "UI/UX Designer",
+        "category": "Figma/Photoshop",
+        "link": "single-portfolio"
+    },
+    {
+        "image": "/images/p1/chisom.jpg",
+        "title": "Frontend Engineer",
+        "category": "Reactjs/Nextjs",
+        "link": "single-portfolio"
+    },
+    {
+        "image": "/images/p1/Daniel.jpg",
+        "title": "Computer Vision Engineer",
+        "category": "NLTK, SpaCy, Transformers, BERT, GPT",
+        "link": "single-portfolio"
+    },
+    {
+        "image": "/images/p1/johnson.jpg",
+        "title": "Mobile Frontend Engineer",
+        "category": "Flutter",
+        "link": "single-portfolio"
+    }
+]

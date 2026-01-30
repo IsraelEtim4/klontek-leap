@@ -1,0 +1,20 @@
+[
+    {
+        "image": "/images/v2/charlse.jpg",
+        "rating": 5,
+        "testimonial": "Joining this academy was the best decision I made for my career. The hands-on training and mentorship helped me grow into a confident Lead Developer.",
+        "author": {
+            "name": "Onochie Charles",
+            "role": "Lead Developer"
+        }
+    },
+    {
+        "image": "/images/team/steve.jpg",
+        "rating": 5,
+        "testimonial": "The academy’s innovative approach to learning transforms technical skills and leadership abilities. I highly recommend it to anyone aspiring to excel in tech.",
+        "author": {
+            "name": "Dr I.M Steve ",
+            "role": "CTO Kobi"
+        }
+    }
+]

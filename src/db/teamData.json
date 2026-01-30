@@ -1,0 +1,91 @@
+[
+    {
+      "id": 1,
+      "name": "O. I Joseph",
+      "position": "CEO & Founder",
+      "image": "/images/team/Joe.jpg",
+      "socialMedia": {
+        "linkedin": "https://www.linkedin.com/",
+        "twitter": "https://twitter.com/",
+        "instagram": "https://www.instagram.com/"
+      }
+    },
+    {
+      "id": 2,
+      "name": "Dr. O. U. Emmanuel",
+      "position": "Managing Director",
+      "image": "/images/team/daddy_go.jpg",
+      "socialMedia": {
+        "linkedin": "https://www.linkedin.com/",
+        "twitter": "https://twitter.com/",
+        "instagram": "https://www.instagram.com/"
+      }
+    },
+    {
+      "id": 3,
+      "name": "Dr Uche Igboeli ",
+      "position": "CTO",
+      "image": "/images/team/uche.jpg",
+      "socialMedia": {
+        "linkedin": "https://www.linkedin.com/",
+        "twitter": "https://twitter.com/",
+        "instagram": "https://www.instagram.com/"
+      }
+    },
+    {
+      "id": 4,
+      "name": "Msc Tricia Ibe",
+      "position": "Product Manager",
+      "image": "/images/team/tricia.jpg",
+      "socialMedia": {
+        "linkedin": "https://www.linkedin.com/",
+        "twitter": "https://twitter.com/",
+        "instagram": "https://www.instagram.com/"
+      }
+    },
+    {
+      "id": 5,
+      "name": "Uzor Benjamin",
+      "position": "Lead Backend Engineer",
+      "image": "/images/team/Uzor.jpg",
+      "socialMedia": {
+        "linkedin": "https://www.linkedin.com/",
+        "twitter": "https://twitter.com/",
+        "instagram": "https://www.instagram.com/"
+      }
+    },
+    {
+      "id": 6,
+      "name": "Ahmed Kenny",
+      "position": "Lead Software Engineer",
+      "image": "/images/team/desmond.jpg",
+      "socialMedia": {
+        "linkedin": "https://www.linkedin.com/",
+        "twitter": "https://twitter.com/",
+        "instagram": "https://www.instagram.com/"
+      }
+    },
+    {
+      "id": 7,
+      "name": "Chiamaka Azuh",
+      "position": "Lead UI/UX Designer",
+      "image": "/images/team/ama.jpg",
+      "socialMedia": {
+        "linkedin": "https://www.linkedin.com/",
+        "twitter": "https://twitter.com/",
+        "instagram": "https://www.instagram.com/"
+      }
+    },
+    {
+      "id": 8,
+      "name": "Onyeka Bridget",
+      "position": "HR Klontek",
+      "image": "/images/team/bridget.jpg",
+      "socialMedia": {
+        "linkedin": "https://www.linkedin.com/",
+        "twitter": "https://twitter.com/",
+        "instagram": "https://www.instagram.com/"
+      }
+    }
+  ]
+  

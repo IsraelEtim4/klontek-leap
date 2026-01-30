@@ -1,0 +1,91 @@
+[
+    {
+      "id": 1,
+      "name": "Johnny Smith",
+      "position": "Frontend Developer",
+      "image": "/images/students/one.jpg",
+      "socialMedia": {
+        "linkedin": "https://www.linkedin.com/",
+        "twitter": "https://twitter.com/",
+        "instagram": "https://www.instagram.com/"
+      }
+    },
+    {
+      "id": 2,
+      "name": "Emmanuel Jones",
+      "position": "Cyber Security Expert",
+      "image": "/images/students/two.jpg",
+      "socialMedia": {
+        "linkedin": "https://www.linkedin.com/",
+        "twitter": "https://twitter.com/",
+        "instagram": "https://www.instagram.com/"
+      }
+    },
+    {
+      "id": 3,
+      "name": "Pretty Kiel",
+      "position": "Web Developer",
+      "image": "/images/students/three.jpg",
+      "socialMedia": {
+        "linkedin": "https://www.linkedin.com/",
+        "twitter": "https://twitter.com/",
+        "instagram": "https://www.instagram.com/"
+      }
+    },
+    {
+      "id": 4,
+      "name": "Fidel Mike",
+      "position": "Flutter Developer",
+      "image": "/images/students/four.jpg",
+      "socialMedia": {
+        "linkedin": "https://www.linkedin.com/",
+        "twitter": "https://twitter.com/",
+        "instagram": "https://www.instagram.com/"
+      }
+    },
+    {
+      "id": 5,
+      "name": "Joanah Mikel",
+      "position": "Backend Developer",
+      "image": "/images/students/five.jpg",
+      "socialMedia": {
+        "linkedin": "https://www.linkedin.com/",
+        "twitter": "https://twitter.com/",
+        "instagram": "https://www.instagram.com/"
+      }
+    },
+    {
+      "id": 6,
+      "name": "Uche Chuks ",
+      "position": "Dev Ops Engineer",
+      "image": "/images/students/six.jpg",
+      "socialMedia": {
+        "linkedin": "https://www.linkedin.com/",
+        "twitter": "https://twitter.com/",
+        "instagram": "https://www.instagram.com/"
+      }
+    },
+    {
+      "id": 7,
+      "name": "Sarah Jones Kiel",
+      "position": "Fullstack Developer",
+      "image": "/images/students/seven.jpg",
+      "socialMedia": {
+        "linkedin": "https://www.linkedin.com/",
+        "twitter": "https://twitter.com/",
+        "instagram": "https://www.instagram.com/"
+      }
+    },
+    {
+      "id": 8,
+      "name": "Onyeka Bridget",
+      "position": "Robotics Engineer",
+      "image": "/images/students/eight.jpg",
+      "socialMedia": {
+        "linkedin": "https://www.linkedin.com/",
+        "twitter": "https://twitter.com/",
+        "instagram": "https://www.instagram.com/"
+      }
+    }
+  ]
+  
